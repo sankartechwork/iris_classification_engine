@@ -2,5 +2,5 @@ numpy
 pandas<3
 streamlit
 altair<4.2.2
-sklearn
+scikit-learn
 pickle
